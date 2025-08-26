@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "titulo": "John Wick: Bailarina",
+    "subtitulo": "Diretor: Len Wiseman",
+    "ano": 2025,
+    "poster": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3FzrWaQLXZNNYmspZsFVLfjJs2tdBnlHEQXGSswaBrAFmV1Hf"
+  },
+  {
+    "id": 2,
+    "titulo": "Divertida Mente",
+    "subtitulo": "Disney Pixar",
+    "ano": 2015,
+    "poster": "https://images.justwatch.com/poster/321217001/s718/divertida-mente.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "Meu Ano em Oxford",
+    "subtitulo": "Diretor: Sophie Hyde",
+    "ano": 2024,
+    "poster": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUge84PbLfHMd3sCuoWMspyvQH9xVun5oZXmPdliOe3-RnZaFQ"
+  },
+  {
+    "id": 4,
+    "titulo": "Madagascar",
+    "subtitulo": "DreamWorks Animation",
+    "ano": 2005,
+    "poster": "https://play-lh.googleusercontent.com/qdsjdsl_pyaVru_71XhtqYBLdVQXRQI1eHsGgsZJgpgOJhTFlt9SORayzBuuFuSp3NPG"
+  },
+  {
+    "id": 5,
+    "titulo": "Vingadores: Ultimato",
+    "subtitulo": "Marvel Studios",
+    "ano": 2019,
+    "poster": "https://i.pinimg.com/originals/6e/8f/ef/6e8fef5b40a955e0a48eb29e821acd4b.jpg"
+  },
+  {
+    "id": 6,
+    "titulo": "Como Eu Era Antes de Você",
+    "subtitulo": "Diretor: Thea Sharrock",
+    "ano": 2016,
+    "poster": "https://play-lh.googleusercontent.com/JQKfopRtWqyD1cUXjx4V00qLnKecgKlSTS6sL0YX1T0H4bzyOK8SxdQIUbZ6NTsKfkBm=w240-h480-rw"
+  }
+]
